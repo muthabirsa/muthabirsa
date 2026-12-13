@@ -1,16 +1,28 @@
-## Hi there 👋
+# مُثابر للتقديم على الوظائف | Muthabir
 
-<!--
-**muthabirsa/muthabirsa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+تعبت من التقديم؟ نقدّم عنك على وظائف تناسب تخصصك ومدينتك.
+تقديم يدوي عبر قنوات التوظيف الرسمية للشركات، وتتابع كل تقديم بنفسك من حسابك.
 
-Here are some ideas to get you started:
+Muthabir is a registered Saudi job-application service. Our team manually
+applies for you through official employer channels, and you follow every
+application yourself from your account. No job or interview guarantee.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Saudi job market data
+
+On 12 December 2026 our board held **20,673 active job ads** inside
+Saudi Arabia from **4,955 employers**.
+
+- Report (Arabic): https://muthabirsa.com/guides/saudi-job-market-2026
+- Report (English): https://muthabirsa.com/en/guides/saudi-job-market-2026
+- Best job sites in Saudi Arabia: https://muthabirsa.com/guides/saudi-job-sites
+
+## Links
+
+- Website: https://muthabirsa.com
+- Substack: https://muthabirsa.substack.com
+- YouTube: https://www.youtube.com/@muthabir_sa
+- X: https://x.com/muthabirsa
+- TikTok: https://www.tiktok.com/@muthabirsa
+- LinkedIn: https://www.linkedin.com/company/muthabirsa
+
+📍 Riyadh, Saudi Arabia
