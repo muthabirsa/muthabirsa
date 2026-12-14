@@ -24,5 +24,6 @@ Saudi Arabia from **4,955 employers**.
 - X: https://x.com/muthabirsa
 - TikTok: https://www.tiktok.com/@muthabirsa
 - LinkedIn: https://www.linkedin.com/company/muthabirsa
+- Instagram: https://www.instagram.com/muthabirsa
 
 📍 Riyadh, Saudi Arabia
