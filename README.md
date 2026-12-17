@@ -1,16 +1,12 @@
 # مُثابر للتقديم على الوظائف | Muthabir
 
-تعبت من التقديم؟ نقدّم عنك على وظائف تناسب تخصصك ومدينتك.
-يقدّم فريق مُثابر عنك عبر قنوات التوظيف الرسمية للشركات، وتتابع كل تقديم بنفسك من حسابك.
+تعبت من التقديم؟ مُثابر يقدّم على الوظائف المناسبة لتخصصك ومدينتك عبر بوابات الشركات الرسمية، وتتابع كل تقديم وتتحقق منه بنفسك من حسابك.
 
-Muthabir is a registered Saudi job-application service. Our team
-applies for you through official employer channels, and you follow every
-application yourself from your account. No job or interview guarantee.
+Muthabir is a registered Saudi job-application service. Muthabir applies to jobs matching your specialty and city through companies' official career portals, and you can follow and check each application yourself from your account. No job or interview guarantee.
 
 ## Saudi job market data
 
-On 12 December 2026 our board held **20,673 active job ads** inside
-Saudi Arabia from **4,955 employers**.
+On 12 December 2026 our board held **20,673 active job ads** inside Saudi Arabia from **4,955 employers**.
 
 - Report (Arabic): https://muthabirsa.com/guides/saudi-job-market-2026
 - Report (English): https://muthabirsa.com/en/guides/saudi-job-market-2026
