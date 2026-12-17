@@ -1,9 +1,9 @@
 # مُثابر للتقديم على الوظائف | Muthabir
 
 تعبت من التقديم؟ نقدّم عنك على وظائف تناسب تخصصك ومدينتك.
-تقديم يدوي عبر قنوات التوظيف الرسمية للشركات، وتتابع كل تقديم بنفسك من حسابك.
+يقدّم فريق مُثابر عنك عبر قنوات التوظيف الرسمية للشركات، وتتابع كل تقديم بنفسك من حسابك.
 
-Muthabir is a registered Saudi job-application service. Our team manually
+Muthabir is a registered Saudi job-application service. Our team
 applies for you through official employer channels, and you follow every
 application yourself from your account. No job or interview guarantee.
 
