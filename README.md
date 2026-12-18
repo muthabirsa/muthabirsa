@@ -21,5 +21,7 @@ On 12 December 2026 our board held **20,673 active job ads** inside Saudi Arabia
 - TikTok: https://www.tiktok.com/@muthabirsa
 - LinkedIn: https://www.linkedin.com/company/muthabirsa
 - Instagram: https://www.instagram.com/muthabirsa
+- dev.to: https://dev.to/muthabirsa
+  - Medium: https://medium.com/@muthabirsa
 
 📍 Riyadh, Saudi Arabia
